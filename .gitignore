@@ -2,16 +2,15 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
 .pytest_cache/
 .coverage
 
-# Python virtual environments
+# Virtual environments
 venv/
 venv312/
 .venv/
 
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
 !.env.example
